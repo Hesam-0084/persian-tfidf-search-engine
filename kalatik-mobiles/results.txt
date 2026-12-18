@@ -1,0 +1,85 @@
+Search Query: گوشی سامسونگ با دوربین قوی و 5G
+Similarity Metric: Cosine
+Top 5 Results:
+1. گوشی موبایل سامسونگ مدل Galaxy F15 5G دو سیم کارت ظرفیت 128/6 گیگابایت
+   Document: product_42477.txt (ID: 42477)
+   Score: 0.2318
+2. گوشی موبایل سامسونگ مدل Galaxy A15 5G دو سیم کارت ظرفیت 256/8 گیگابایت
+   Document: product_40455.txt (ID: 40455)
+   Score: 0.2299
+3. گوشی موبایل سامسونگ مدل Galaxy M15 5G دو سیم کارت ظرفیت 128/4 گیگابایت
+   Document: product_42321.txt (ID: 42321)
+   Score: 0.2299
+4. گوشی موبایل سامسونگ مدل Galaxy A15 5G دو سیم کارت ظرفیت 128/4 گیگابایت
+   Document: product_40457.txt (ID: 40457)
+   Score: 0.2287
+5. گوشی موبایل سامسونگ مدل Galaxy A15 5G دو سیم کارت ظرفیت 128/6 گیگابایت
+   Document: product_40459.txt (ID: 40459)
+   Score: 0.2283
+============================================================
+Search Query: گوشی شیائومی با حافظه 256 و رم 12
+Similarity Metric: Cosine
+Top 5 Results:
+1. گوشی موبایل شیائومی Redmi Note 13 5G دو سیم کارت ظرفیت 256/12 گیگابایت
+   Document: product_39235.txt (ID: 39235)
+   Score: 0.2108
+2. گوشی موبایل شیائومی Redmi Note 13 5G دو سیم کارت ظرفیت 256/8 گیگابایت
+   Document: product_39242.txt (ID: 39242)
+   Score: 0.1862
+3. گوشی موبایل شیائومی مدل Poco X6 5G دو سیم کارت ظرفیت 256/8 گیگابایت
+   Document: product_40930.txt (ID: 40930)
+   Score: 0.1852
+4. گوشی موبایل شیائومی مدل Xiaomi 14 Pro 5G دو سیم کارت ظرفیت 256/12 گیگابایت
+   Document: product_42480.txt (ID: 42480)
+   Score: 0.1824
+5. گوشی موبایل شیائومی مدل Poco X6 Pro 5G دو سیم کارت ظرفیت 256/8 گیگابایت
+   Document: product_45823.txt (ID: 45823)
+   Score: 0.1795
+============================================================
+Search Query: گوشی اپل آیفون دو سیم کارت
+Similarity Metric: Cosine
+Top 2 Results:
+1. گوشی موبایل اپل مدل iPhone 16 Plus دو سیم کارت ظرفیت 256/8 گیگابایت
+   Document: product_44530.txt (ID: 44530)
+   Score: 0.2048
+2. گوشی موبایل اپل مدل iPhone 16e CH/A Not Active دو سیم کارت ظرفیت 128/8 گیگابایت
+   Document: product_46935.txt (ID: 46935)
+   Score: 0.1991
+============================================================
+Search Query: گوشی دکمه‌ای ساده هانوفر
+Similarity Metric: Cosine
+Top 5 Results:
+1. گوشی موبایل هانوفر مدل (2G) 5300 دو سیم کارت
+   Document: product_48019.txt (ID: 48019)
+   Score: 0.1156
+2. گوشی موبایل هانوفر مدل (2024) 105 دو سیم کارت
+   Document: product_48027.txt (ID: 48027)
+   Score: 0.1066
+3. گوشی موبایل هانوفر مدل (2023) 2760Flip دو سیم کارت
+   Document: product_48044.txt (ID: 48044)
+   Score: 0.1009
+4. گوشی موبایل هانوفر مدل 106 دو سیم کارت
+   Document: product_48021.txt (ID: 48021)
+   Score: 0.1001
+5. گوشی موبایل هانوفر مدل 210 دو سیم کارت
+   Document: product_48039.txt (ID: 48039)
+   Score: 0.0995
+============================================================
+Search Query: گوشی با باتری 5000 و شارژ سریع
+Similarity Metric: Cosine
+Top 5 Results:
+1. گوشی موبایل شیائومی مدل Poco F6 5G دو سیم کارت ظرفیت 256/12 گیگابایت
+   Document: product_42677.txt (ID: 42677)
+   Score: 0.0871
+2. گوشی موبایل شیائومی مدل Poco F6 Pro 5G دو سیم کارت ظرفیت 256/12 گیگابایت
+   Document: product_42299.txt (ID: 42299)
+   Score: 0.0763
+3. گوشی موبایل شیائومی مدل Poco F6 Pro 5G دو سیم کارت ظرفیت 512/12 گیگابایت
+   Document: product_47351.txt (ID: 47351)
+   Score: 0.0750
+4. گوشی موبایل بلک ویو مدل Shark 8 دو سیم کارت ظرفیت 128/8 گیگابایت
+   Document: product_46294.txt (ID: 46294)
+   Score: 0.0713
+5. گوشی موبایل سامسونگ مدل Galaxy A14 5G دو سیم کارت ظرفیت 64/4 گیگابایت
+   Document: product_32154.txt (ID: 32154)
+   Score: 0.0647
